@@ -175,13 +175,9 @@ state["feedback"]          = critic_chain.invoke({"report": state["report"]})
 
 ## ⚠️ Notes & Security
 
-- **Never commit `.env`.** It's listed in `.gitignore`. If you ever leak API keys, **rotate them immediately** in the Mistral & Tavily dashboards.
 - The scraper truncates page text to 3000 characters to keep prompts small — extend in `tools.py` if you need deeper reads.
 - `temperature=0` is used for deterministic, factual output; raise it for more creative reports.
 - Web search returns a maximum of 5 results (`max_results=5`) from Tavily.
 
 ---
 
-## 📜 License
-
-This project is shared for educational / portfolio purposes. Add a license file if you intend to distribute it.
